@@ -2,7 +2,7 @@ import axios from 'axios';
 
 const BASE = window.location.hostname === 'localhost'
   ? 'http://localhost:4001/api'
-  : 'http://10.0.0.207:4001/api';
+  : 'https://stockmap-backend-2026-production.up.railway.app';
 
 const api = axios.create({ baseURL: BASE });
 
