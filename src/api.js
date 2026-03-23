@@ -1,10 +1,6 @@
 import axios from 'axios';
 
-const BASE = window.location.hostname === 'localhost'
-  ? 'http://localhost:4001/api'
-  : 'https://stockmap-backend-2026-production.up.railway.app';
-
-const api = axios.create({ baseURL: BASE });
+const api = axios.create({ baseURL: 'https://stockmap-backend-2026-production.up.railway.app/api' });
 
 export const products = {
   getAll:       (params) => api.get('/products', { params }),
